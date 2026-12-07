@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../SportHub.Application/SportHub.Application.csproj" />
+  <Project Path="../SportHub.Domain/SportHub.Domain.csproj" />
+  <Project Path="../SportHub.Infrastructure/SportHub.Infrastructure.csproj" />
+  <Project Path="../SportHub.Tests/SportHub.Tests.csproj" />
+  <Project Path="SportHub.Api/SportHub.Api.csproj" />
+</Solution>
